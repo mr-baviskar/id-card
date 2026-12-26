@@ -1,4 +1,4 @@
-# Private Identity Vault
+# Private Identity Vault 
 
 A private identity card and document vault for a single owner. Access to the profile is by owner-issued one-time codes only.
 
