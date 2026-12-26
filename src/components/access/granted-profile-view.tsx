@@ -26,7 +26,7 @@ const actionButtonClass = 'visitor-print-hide inline-flex h-10 w-10 shrink-0 ite
 
 /**
  * Accent colors stay deliberately restrained so the visitor page reads like a
- * professional contact sheet rather than a large, theme-colored banner.
+ * polished contact sheet rather than a large, theme-colored banner.
  */
 const VISITOR_THEMES = {
   ink: { stripe: 'bg-[#172033]', accent: 'bg-[#172033] hover:bg-[#28354B]' },
