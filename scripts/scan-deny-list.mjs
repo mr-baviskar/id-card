@@ -18,7 +18,7 @@ const SKIP_DIRS = new Set([
   'node_modules', '.git', '.next', 'coverage', 'test-results', 'playwright-report',
   'blob-report', '.vercel', '.playwright', '.vitest', 'out', 'build', 'tmp', 'dist',
 ]);
-const SKIP_FILES = new Set(['package-lock.json', 'next-env.d.ts', 'tsconfig.tsbuildinfo']);
+const SKIP_FILES = new Set(['package-lock.json', 'next-env.d.ts', 'tsconfig.tsbuildinfo', 'results.sarif']);
 const ALLOWED_FILES = new Set(FIXTURES.map((p) => p.split('/').join(sep)));
 const MAX_BYTES = 2 * 1024 * 1024;
 
