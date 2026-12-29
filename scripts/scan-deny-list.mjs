@@ -19,6 +19,7 @@ const SKIP_DIRS = new Set([
   'blob-report', '.vercel', '.playwright', '.vitest', 'out', 'build', 'tmp', 'dist',
 ]);
 const SKIP_FILES = new Set(['package-lock.json', 'next-env.d.ts', 'tsconfig.tsbuildinfo']);
+const SKIP_PATHS = new Set(['results.sarif']);
 const ALLOWED_FILES = new Set(FIXTURES.map((p) => p.split('/').join(sep)));
 const MAX_BYTES = 2 * 1024 * 1024;
 
@@ -56,6 +57,7 @@ function walk(dir, out = []) {
     }
     if (!entry.isFile()) continue;
     if (SKIP_FILES.has(entry.name)) continue;
+    if (SKIP_PATHS.has(rel.split(sep).join('/'))) continue;
     if (ALLOWED_FILES.has(rel)) continue;
     if (statSync(full).size > MAX_BYTES) continue;
     out.push(rel);
