@@ -24,6 +24,7 @@
     "keys:rotate": "node scripts/rotate-keys.mjs"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
     "postcss": "^8.5.32",
     "eslint-config-next": {
       "@typescript-eslint/eslint-plugin": "8.72.1",

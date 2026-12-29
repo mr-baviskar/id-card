@@ -117,7 +117,7 @@ export function DashboardLiveSync({ ownerId }: { ownerId: string }) {
     }
 
     // Whenever the owner comes back to the tab or regains the network, read
-    // fresh data straight away (and let the poll resume from its base delay).
+    // fresh data straight away (and let the poll continue from its base delay).
     const refreshWhenActive = () => {
       if (document.visibilityState !== 'visible') return;
       startFallback(true);
